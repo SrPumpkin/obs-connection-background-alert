@@ -1,0 +1,45 @@
+{
+  "name": "obs-connection-background-alert",
+  "displayName": "OBS Connection Quality Indicator",
+  "version": "1.1.3",
+  "author": "SrPumpkin",
+  "website": "",
+  "email": "",
+  "dependencies": {
+    "obs-studio": {
+      "version": "32.0.4",
+      "baseUrl": "https://github.com/obsproject/obs-studio/releases/download",
+      "filename": "OBS-Studio-32.0.4-Sources.tar.gz",
+      "label": "OBS Studio sources",
+      "hashes": {
+        "windows-x64": "d9e62ea24305fbfe14c69a6422de1525fe84da232df2cc0d7e4601a840bdbba8"
+      }
+    },
+    "prebuilt": {
+      "version": "2025-08-23",
+      "baseUrl": "https://github.com/obsproject/obs-deps/releases/download",
+      "label": "Pre-built OBS dependencies",
+      "hashes": {
+        "windows-x64": "8de229cff6f1981508c0eb646b35e644633a5855787b9f5d3b90ae2aeb87ffc1"
+      }
+    },
+    "qt6": {
+      "version": "2025-08-23",
+      "baseUrl": "https://github.com/obsproject/obs-deps/releases/download",
+      "label": "Pre-built Qt 6",
+      "hashes": {
+        "windows-x64": "c62e82483bc7c0bf199e8ac3220c66a85a6e8a0cd69a05b6d44f873b830e415f"
+      }
+    }
+  },
+  "platformConfig": {
+    "windows-x64": {
+      "generator": "Visual Studio 17 2022",
+      "architecture": "x64"
+    },
+    "linux-x86_64": {
+      "generator": "Ninja",
+      "architecture": "x86_64"
+    }
+  }
+}

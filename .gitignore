@@ -1,0 +1,41 @@
+# CLion / JetBrains
+.idea/
+.vs/
+cmake-build-*/
+
+# Project builds and downloaded SDKs
+.deps/
+build-*/
+out/
+dist/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+*.vcxproj
+*.vcxproj.filters
+*.sln
+
+# Compiled files
+*.dll
+*.exe
+*.lib
+*.pdb
+*.exp
+*.obj
+*.ilk
+*.idb
+*.o
+*.so
+*.a
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.user
+*.suo
+*.swp
+*~
